@@ -1,0 +1,16 @@
+const sequelize = require('../util/database')
+const Sequelize = require('sequelize')
+const Order = sequelize.define('order', {
+    id: {
+        type: Sequelize.INTEGER,
+        autoIncrement: true,
+        allowNull: false,
+        primaryKey: true
+    },
+    realisationDate: {
+        type: Sequelize.DATEONLY,
+        allowNull: false,
+    }
+})
+
+module.exports = Order
